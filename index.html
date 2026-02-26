@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Câu Lạc Bộ Trường Xuân Giang</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            margin:0;
+            background:#f4f6f9;
+            line-height:1.6;
+        }
+
+        header{
+            background:#2e86de;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+
+        section{
+            padding:20px;
+        }
+
+        .clubs{
+            display:grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+            gap:20px;
+        }
+
+        .club{
+            background:white;
+            padding:15px;
+            border-radius:10px;
+            box-shadow:0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .club img{
+            width:100%;
+            border-radius:8px;
+        }
+
+        .club h3{
+            color:#2e86de;
+        }
+
+        form{
+            background:white;
+            padding:20px;
+            border-radius:10px;
+            max-width:500px;
+            margin:auto;
+            box-shadow:0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        input, select, textarea{
+            width:100%;
+            padding:8px;
+            margin:8px 0;
+            border-radius:5px;
+            border:1px solid #ccc;
+        }
+
+        button{
+            background:#2e86de;
+            color:white;
+            border:none;
+            padding:10px;
+            cursor:pointer;
+            border-radius:5px;
+            width:100%;
+        }
+
+        button:hover{
+            background:#1b4f72;
+        }
+
+        footer{
+            text-align:center;
+            padding:15px;
+            background:#2e86de;
+            color:white;
+            margin-top:20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>CÁC CÂU LẠC BỘ TRƯỜNG XUÂN GIANG</h1>
+    <p>Khám phá và đăng ký tham gia ngay hôm nay!</p>
+</header>
+
+<!-- PHẦN 1: GIỚI THIỆU CÂU LẠC BỘ -->
+<section>
+    <h2>1. Giới thiệu các câu lạc bộ</h2>
+
+    <div class="clubs">
+
+        <div class="club">
+            <img src="https://scontent.fhan18-1.fna.fbcdn.net/v/t39.30808-6/497742284_1097954195703222_2069165943512472472_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=106&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeGwkzv6zjVjh1z43Oxsc-QyLbRaRJoL3OcttFpEmgvc5yBf5mn24luVdKcLFTo9RamP828aFyjNRY9_XmPUxtRe&_nc_ohc=wku2mfwA2NIQ7kNvwGen7Zo&_nc_oc=AdlmI7vT2YvYYj5zKvlO0ljGMeRv4bwj1IExJCuwlsSW-PWoRuVhM2LPWbqQG02bgZgNLB-SEub4X39HrPinQCu8&_nc_zt=23&_nc_ht=scontent.fhan18-1.fna&_nc_gid=S9oYHnBjs1RAnEL_XOE1Ag&oh=00_Aft6akaKP2z8jJ8773TySk239i4FWL8FqCOH3KtLP1kNpQ&oe=69A4E550" alt="CLB Hát">
+            <h3>🎤 CLB Hát</h3>
+            <p>Nơi dành cho các bạn yêu thích ca hát, biểu diễn và phát triển năng khiếu âm nhạc.</p>
+        </div>
+
+        <div class="club">
+            <img src="https://scontent.fhan18-1.fna.fbcdn.net/v/t39.30808-6/547414228_1181022117396429_4345412420984703658_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=13d280&_nc_eui2=AeHEWKSvnEsXlpdquhKbJVbfjSORJtDoeMGNI5Em0Oh4wWw8sJnnDAAW_0HuDxfNBxko-OsZ_oShahLUilS0Cp8M&_nc_ohc=TEXmdOG50yMQ7kNvwHKO4g9&_nc_oc=AdkzEb9t42bkFodil_7SWkWwxYKd0OkYp3D1GFkgOtIQGKDp8YndCluFY_e3X4AqoFP9buJs7Ftqe5IrvFksN73Q&_nc_zt=23&_nc_ht=scontent.fhan18-1.fna&_nc_gid=zTDCV9a0Ol3Ef5BYPq07NQ&oh=00_AfviWLNVOU0EwYrJ-CbA-Ix5qgqgLyihfkJRmOeQlSUYAQ&oe=69A4D8F3" alt="CLB Nhảy">
+            <h3>💃 CLB Nhảy</h3>
+            <p>Rèn luyện kỹ năng vũ đạo, tham gia biểu diễn trong các sự kiện của trường.</p>
+        </div>
+
+        <div class="club">
+<img src="https://scontent.fhan18-1.fna.fbcdn.net/v/t39.30808-6/497779970_1086488460183129_4360968022923095638_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeHZtgdQjLQteepeCpHn8fw2hXD_6kF_ECqFcP_qQX8QKnycswubt5vahXt5ehloSoWIIT0Dk5mydslBpkuSgOLT&_nc_ohc=A9u2f9Vqf0kQ7kNvwGlQi4O&_nc_oc=AdmaUpO33_t8TAZeIyD81oWaGXTptOtn8nZfmvzcpJeT6qmKU7g4pcAZOjdpv7mWv-WlcGMFmd7jziM4190I0WKD&_nc_zt=23&_nc_ht=scontent.fhan18-1.fna&_nc_gid=VuJakv2mXU-C7IEraIlNXQ&oh=00_AfvWaFN_bmrZQ_Ny1qrw3Yi2lCqi0K7yxbmZdS9W05nIpA&oe=69A4CA32" alt="CLB Múa">
+            <h3>🌸 CLB Múa</h3>
+            <p>Phát triển năng khiếu múa truyền thống và hiện đại.</p>
+        </div>
+
+        <div class="club">
+            <img src="https://scontent.fhan18-1.fna.fbcdn.net/v/t39.30808-6/603935432_1261929852638988_375709705788411641_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeHrn_PplJuNKWTN3Ta60eR4l7nxavKZJfKXufFq8pkl8hUytOReHHgs2TB-HsG0pMgwL3e12oKmZfoQB2uRDxad&_nc_ohc=8aUDeFvUlC8Q7kNvwHYX99c&_nc_oc=AdlidJMXeXnpy3oSQb5c3KTtlgB1AmTV5fJsUUsG3AiukDBTilXlXc44eNEiZ1OnPSha3XIFvpiwRnf6JDoFZxdF&_nc_zt=23&_nc_ht=scontent.fhan18-1.fna&_nc_gid=C7yby-JlIA9dCYbpOSn7hw&oh=00_Afs6p9tWGN9ZP6Mz0QRXAPLGDrJ8mk9hTY2u5i4GipTYfQ&oe=69A4B3C6" alt="CLB Tình nguyện">
+            <h3>🤝 CLB Tình nguyện</h3>
+            <p>Tham gia các hoạt động thiện nguyện, vì cộng đồng và xã hội.</p>
+        </div>
+
+        <div class="club">
+<img src="https://scontent.fhan18-1.fna.fbcdn.net/v/t39.30808-6/581803029_1234474808717826_5199905426076433216_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=13d280&_nc_eui2=AeG6aFSz6tPVh37CS5yaiPMX4Mk8sr6kucTgyTyyvqS5xFP-vSxo3U4twWTXj4R9F-K2IbC1p09oZrPlzSQ-5mWP&_nc_ohc=1BL1TE_D220Q7kNvwGk01V0&_nc_oc=Adkbnl1QcWnZ8gBZTkiOmxDqgnYuKQFq-kU_prEEoXfFHAYwjgzwz6ZdiQMaLUV4lgwmSiAT7WQlAXSmYhRjMpGv&_nc_zt=23&_nc_ht=scontent.fhan18-1.fna&_nc_gid=tUChbu_6Ttxyn5Ks0CNICg&oh=00_AfsCCLO_pPk58DC6Ktob4wCSc4GlAnzszV5VOgVGzcElFA&oe=69A4C205" alt="CLB Vẽ">
+            <h3>🎨 CLB Vẽ</h3>
+            <p>Nơi sáng tạo nghệ thuật, phát triển khả năng hội họa và thiết kế.</p>
+        </div>
+
+        <div class="club">
+            <img src="https://scontent.fhan18-1.fna.fbcdn.net/v/t39.30808-6/525128391_1144304401068201_2444235683521400702_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=13d280&_nc_eui2=AeFCGg5wVzsR7coXixZFIj6x_3W8TgB00Nn_dbxOAHTQ2e_BnJ8tkRIJGZxAPVdWsTj4b7AnfERnwF3lNVHpZifI&_nc_ohc=_ZIhP0KsoJoQ7kNvwGx2w7y&_nc_oc=AdnGoWI3zdV9nXLC7kQw36uWFVNHW0z82BNm0GOz0Uvsv-qxvbsvEJZ_GZj1BUL61NseS4G_jzF8U_hUEdNEbr1a&_nc_zt=23&_nc_ht=scontent.fhan18-1.fna&_nc_gid=UjRcdSkis4FFpWp9bLd9CQ&oh=00_Afs-ydFMcLrAXvPS2j8A-fi18dA6hUAqDqUmOd-HR8avMg&oe=69A4D9C6" alt="CLB Bóng chuyền">
+            <h3>🏐 CLB Bóng chuyền</h3>
+            <p>Rèn luyện thể lực, kỹ năng thi đấu và tinh thần đồng đội.</p>
+        </div>
+
+        <div class="club">
+            
+            <h3>📸 CLB Truyền thông</h3>
+            <p>Phụ trách chụp ảnh, quay phim, viết bài và truyền thông sự kiện của trường.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- PHẦN 2: BIỂU MẪU ĐĂNG KÝ -->
+<section>
+    <h2>2. Biểu mẫu đăng ký tham gia câu lạc bộ</h2>
+
+    <form>
+        <label>Họ và tên:</label>
+        <input type="text" placeholder="Nhập họ và tên" required>
+
+        <label>Lớp:</label>
+        <input type="text" placeholder="Ví dụ: 10A1" required>
+
+        <label>Email:</label>
+        <input type="email" placeholder="example@gmail.com" required>
+
+        <label>Số điện thoại:</label>
+        <input type="tel" placeholder="Nhập số điện thoại" required>
+
+        <label>Chọn câu lạc bộ:</label>
+        <select required>
+            <option value="">-- Chọn câu lạc bộ --</option>
+            <option>CLB Hát</option>
+            <option>CLB Nhảy</option>
+            <option>CLB Múa</option>
+            <option>CLB Tình nguyện</option>
+            <option>CLB Vẽ</option>
+            <option>CLB Bóng chuyền</option>
+<option>CLB Truyền thông</option>
+        </select>
+<label>Lý do tham gia:</label>
+        <textarea rows="4" placeholder="Viết lý do bạn muốn tham gia..."></textarea>
+
+        <button type="submit">Đăng ký</button>
+    </form>
+</section>
+
+<footer>
+    © 2026 Trường Xuân Giang | Thiết kế bởi CLB Truyền Thông
+</footer>
+
+</body>
+</html>
